@@ -1,0 +1,4 @@
+fastapi 
+uvicorn
+transformers
+langchain_google_genai
